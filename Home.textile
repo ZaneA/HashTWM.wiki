@@ -1,1 +1,7 @@
 Welcome to the HashTWM wiki!
+
+Tips and General Concepts:
+* Each window could have multiple tags. 
+* The window will take the initial tag where it's launched.
+* After tagging a window (Mod+Shift+n); the window will appear in that tag view/desktop, at the same time retains the current tag.
+* Only after toggling the tag of the current desktop again (such as at Desktop 1, Mod+Shift+1) will remove the current window from this tag group.
